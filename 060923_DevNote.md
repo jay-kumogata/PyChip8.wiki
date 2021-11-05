@@ -15,4 +15,40 @@ perlも時代遅れだから，新しいスクリプト言語でも勉強しよ�
 
 このシリーズでは，その模様を随時報告します．pythonでエミュレータを作るのは，世界初かもしれません．
 
+### 2006-09-24
+
+準備
+
+プログラミングには，Meadow（emacsのこと）を利用しています．
+python-modeが使えないので，この[サイト](http://sourceforge.net/project/showfiles.php?group_id=86916&package_id=90384&release_id=375396)から，ダウンロード，インストール（c:\Meadow\site-lisp等）します．
+
+そして，.emacsに以下を追加します．
+
+	(autoload 'python-mode "python-mode" nil t)
+	(add-to-list 'auto-mode-alist '("\\.py\\'" . python-mode))
+	(add-hook 'python-mode-hook
+	          '(lambda()
+	             (require 'pycomplete)
+	             (setq indent-tabs-mode nil)))
+
+
+進捗
+
+CPU部から移植を開始しました．以下をコーディングしました．
+
+- CPU.py
+  - CPU_Init()：初期化
+  - CPU_Fin()：終了化
+  - CPU_Step()：N命令を実行するメソッド
+    - 1NNN命令
+    - 2NNN命令
+
+参考
+
+以下は，「[P/ECE研究室](http://www.piece-me.org/chip8-20040328.txt)」より引用しました．
+
+	1NNN	アドレスNNNへ分岐します．
+	2NNN	アドレスNNNに配置されたCHIP-8サブルーチンを呼び出します．
+		サブルーチン呼び出しは，16階層まで入れ子にできます．
+
 以上
