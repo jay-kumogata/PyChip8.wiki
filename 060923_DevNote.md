@@ -173,10 +173,9 @@ Pythonでも，効率が悪いというだけで，エミュレータが書け�
 
 PPUクラス，CPUクラスを修正しました．
 
-PPU.py
+- PPU.py
   - PPU_Dump()：画面ダンプ
-
-CPU.py
+- CPU.py
   - CPU_Step()：N命令を実行するメソッド
   - CPU_Read()，CPU_ReadW()：メモリへの読込み
   - CPU_Write()：メモリへの書込み
