@@ -254,4 +254,22 @@ tkinterによる画面描画ルーチンを実装したので，ウィンドウ�
 
 この方法は，ちょっと現実的じゃないことが分かったので，画面描画部を書き直すかもしれないです．
 
+### 2006-12-09
+
+スクリーンショット
+
+<img src="https://github.com/jay-kumogata/PyChip8/blob/master/screenshots/pychip8_061216_0.PNG" width="320px"/>
+
+進捗状況
+
+tkinterで実装していたグラフィック処理は，性能的に破綻していたので，代替案を探していました．最近，PyGameという，Python/SDLのようなライブラリを発見したので，それを使って，書き直しました．threadとの相性もよく，そこそこの速度で，Chip8エミュレータが動き出しました．
+
+PyGameインストール方法
+
+- (a) Python2.4系（python-2.4.3.msi）のインストール
+- (b) PyGame（pygame-1.7.1release.win32-py2.4.exe）のインストール
+  - [PyGame](http://www.pygame.org/)
+  - [初心者のためのpygameガイド](http://www.unixuser.org/~euske/doc/pygame/newbieguide-j.html)
+
+
 以上
