@@ -271,5 +271,16 @@ PyGameインストール方法
   - [PyGame](http://www.pygame.org/)
   - [初心者のためのpygameガイド](http://www.unixuser.org/~euske/doc/pygame/newbieguide-j.html)
 
+### 2006-12-17
+
+スクリーンショット
+
+<img src="https://github.com/jay-kumogata/PyChip8/blob/master/screenshots/pychip8_061216_0.PNG" width="320px"/>
+
+進捗状況
+
+本日は，特に進捗なしです．スクリーンショットを載せておきます．性能測定をやりましたが，デバッグメッセージ等を表示させないと，そこそこの速度で動くことが分かりました（1/3 fpsぐらい）．
+
+あとは，PyGameをhookして，キー処理をエミュレーションする等を実装する予定です．ただ，基本的に，このプロジェクトも終了かなという気もしています．次は，UPnPスタックとかに，挑戦しようかなぁ．
 
 以上
