@@ -289,6 +289,8 @@ PyGameインストール方法
 
 <img src="https://github.com/jay-kumogata/PyChip8/blob/master/screenshots/pychip8_061223_0.PNG" width="320px"/>
 
+（パドルが動いているのが進捗）
+
 進捗状況
 
 PyGameのキー処理をhookして，キーボードエミュレーションを実装しました．PyGameの場合も，エミュレーションスレッドとウィンドウ制御スレッドは，別々になります．今回は，ウィンドウ制御スレッドで，KEYDOWN，KEYUPイベントを拾って，キー情報を更新し，エミュレーションスレッドで，そのキー情報を読み取るように，実装しました．
