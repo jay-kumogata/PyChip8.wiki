@@ -298,4 +298,35 @@ PyGameのキー処理をhookして，キーボードエミュレーションを�
 - PyChip8.py
   - KEYDOWN，KEYUPイベントにしたがい，キー情報を更新
 
+### 2006-12-29
+
+スクリーンショット
+
+<img src="https://github.com/jay-kumogata/PyChip8/blob/master/screenshots/pychip8_061223_0.PNG" width="320px"/>
+
+（再掲）
+
+進捗状況
+
+最後に，コマンドライン引数で，ROMイメージを指定できるようにしたり，タイミングを調整したりして，ほぼリリースできる状態になりました．あとは，ドキュメントを整備したり，デバッグメッセージを出さないようにすれば，リリースかなと思ってます．
+
+問題は，リリースしても，反響がなさそうなことぐらいでしょうか．
+
+
+### 2007-01-02
+
+スクリーンショット
+
+<img src="https://github.com/jay-kumogata/PyChip8/blob/master/screenshots/pychip8_070102_0.PNG" width="320px"/>
+
+進捗状況
+
+スクリプト言語PythonによるCHIP8エミュレータ（PyChip8 v0.1J）をリリースしました．Pythonによるゲーム機エミュレータは，（たぶん）世界初です．
+
+- [PyChip8 v0.1J](https://github.com/jay-kumogata/PyChip8)
+
+概要
+
+READMEから概要を転載します．
+
 以上
