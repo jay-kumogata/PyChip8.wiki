@@ -327,6 +327,6 @@ PyGameのキー処理をhookして，キーボードエミュレーションを�
 
 概要
 
-READMEから概要を転載します．
+[README](https://github.com/jay-kumogata/PyChip8/blob/master/README.txt)から概要を転載します．
 
 以上
