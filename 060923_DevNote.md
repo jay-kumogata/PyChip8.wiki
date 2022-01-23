@@ -163,7 +163,7 @@ PPUクラスを修正開始しました．
 
 スクリーンショット
 
-<img src="http://infones.up.seesaa.net/pychip8_061021_1.PNG" width="320px"/>
+<img src="https://github.com/jay-kumogata/PyChip8/blob/master/screenshots/pychip8_061021_1.PNG" width="320px"/>
 
 tkinterによるグラフィック描画が未完成のため，暫定でVRAMの中身をアスキーアートで表示する処理を作成しました．
 Pongを実行して，20クロック目のスクリーンショットです．
@@ -203,7 +203,7 @@ CPU.py
 
 スクリーンショット
 
-<img src="http://infones.up.seesaa.net/pychip8_061029_1.PNG" width="320px"/>
+<img src="https://github.com/jay-kumogata/PyChip8/blob/master/screenshots/pychip8_061029_1.PNG" width="320px"/>
 
 前回のスクリーンショットと同じに見えますが、ボールが移動しているのが見えます．
 Pongの400クロック目ぐらいのショットです．
@@ -231,7 +231,7 @@ Pongの400クロック目ぐらいのショットです．
 
 tkinterによる画面描画ルーチンを実装したので，ウィンドウに表示されるようになりました．
 
-<img src="http://infones.up.seesaa.net/pychip8_061105_1.PNG" width="320px"/>
+<img src="https://github.com/jay-kumogata/PyChip8/blob/master/screenshots/pychip8_061105_1.PNG" width="320px"/>
 
 進捗状況
 
@@ -246,7 +246,7 @@ tkinterによる画面描画ルーチンを実装したので，ウィンドウ�
 
 スクリーンショット
 
-<img src="http://infones.up.seesaa.net/pychip8_061105_1.PNG" width="320px"/>
+<img src="https://github.com/jay-kumogata/PyChip8/blob/master/screenshots/pychip8_061105_1.PNG" width="320px"/>
 
 性能測定
 
